@@ -403,6 +403,16 @@ p { margin: 0 0 1em; }
 .step p { color: var(--muted); margin: 0; }
 
 /* Service estimates */
+.pricing-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+@media (min-width: 560px) { .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1050px) { .pricing-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.price-card { padding: 1.3rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); }
+.price-card h3 { font-size: 1.1rem; }
+.price-card p:last-child { margin: 0; color: var(--muted); }
+.price-amount { margin: 0.35rem 0 0.6rem; color: var(--blue-900); font-size: clamp(1.4rem, 3vw, 1.85rem); font-weight: 800; }
+.pricing-terms { margin: 1.2rem 0; color: var(--muted); }
+.pricing-terms p { margin: 0; }
+
 .estimate-callout {
   display: flex;
   align-items: center;
