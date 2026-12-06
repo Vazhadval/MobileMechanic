@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mobile Mechanic - we come to you. Certified on-site car repair, diagnostics, maintenance, and emergency roadside service.">
-  <title>Mobile Mechanic | On-Site Car Repair</title>
+  <meta name="description" content="DFW AutoTech provides mobile mechanic services in Dallas–Fort Worth. Call to discuss your vehicle and confirm availability at your address.">
+  <title>dfwautotech.com | Mobile Mechanic in Dallas-Fort Worth, TX</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,24 +14,27 @@
 
   <header class="site-header" id="top">
     <div class="container nav-wrap">
-      <a href="#top" class="logo" aria-label="Mobile Mechanic home">
-        <span class="logo-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>
-        </span>
-        Mobile<strong>Mechanic</strong>
+      <a href="#top" class="logo" aria-label="dfwautotech.com home">
+        <img class="brand-logo" src="assets/dfw-autotech-logo-header.png" alt="DFW AutoTech">
       </a>
-
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
-        <span></span><span></span><span></span>
-      </button>
 
       <nav id="nav-menu" class="nav-menu" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#how-it-works">How It Works</a>
-        <a href="#pricing">Pricing</a>
+        <a href="#pricing">Estimates</a>
+        <a href="#service-areas">Service Areas</a>
         <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn btn-small">Book Now</a>
+        <a href="tel:+13322661931" class="btn btn-small">Call Now</a>
       </nav>
+
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button type="button" class="language-option" data-language="en" aria-label="English" aria-pressed="true"><span class="language-full">English</span><span class="language-short">EN</span></button>
+        <button type="button" class="language-option" data-language="es" aria-label="Español" aria-pressed="false"><span class="language-full">Español</span><span class="language-short">ES</span></button>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
@@ -40,42 +43,23 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
-          <span class="badge">Certified technicians &middot; Available 7 days</span>
-          <h1>Car trouble? We come <span class="accent">to you.</span></h1>
-          <p class="lead">
-            Our mobile mechanics diagnose and repair your vehicle right where you park it,
-            at home, at work, or on the roadside. No towing, no waiting rooms.
-          </p>
+          <span class="badge">Dallas–Fort Worth &middot; Call to confirm availability</span>
+          <h1 data-i18n-html="heroTitle">Mobile mechanic in <span class="accent">Dallas–Fort Worth</span></h1>
+          <p class="lead">Mobile auto repair at your location. Call to discuss your vehicle and confirm service for your address.</p>
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Book a Mechanic</a>
-            <a href="tel:+10000000000" class="btn btn-outline">Call (000) 000-0000</a>
+            <a href="tel:+13322661931" class="btn btn-primary">Call Now</a>
+            <a href="#services" class="btn btn-outline">View Services</a>
           </div>
-          <ul class="hero-stats">
-            <li><strong>30 min</strong><span>Average arrival</span></li>
-            <li><strong>5,000+</strong><span>Jobs completed</span></li>
-            <li><strong>4.9&#9733;</strong><span>Customer rating</span></li>
-          </ul>
         </div>
 
-        <div class="hero-card" aria-hidden="true">
-          <div class="hero-card-inner">
-            <div class="van">
-              <svg viewBox="0 0 200 110" width="100%" role="img" aria-label="Mobile mechanic van illustration">
-                <rect x="10" y="20" width="120" height="60" rx="8" fill="#ffffff"/>
-                <path d="M130 40h38l20 25v15h-58z" fill="#ffffff"/>
-                <rect x="30" y="34" width="60" height="22" rx="4" fill="#bfdbfe"/>
-                <rect x="140" y="46" width="22" height="14" rx="3" fill="#bfdbfe"/>
-                <rect x="12" y="62" width="176" height="6" fill="#1e40af" opacity=".25"/>
-                <text x="36" y="72" font-size="11" font-weight="700" fill="#1d4ed8" font-family="Inter, sans-serif">MOBILE MECHANIC</text>
-                <circle cx="48" cy="86" r="12" fill="#1e3a8a"/><circle cx="48" cy="86" r="5" fill="#93c5fd"/>
-                <circle cx="158" cy="86" r="12" fill="#1e3a8a"/><circle cx="158" cy="86" r="5" fill="#93c5fd"/>
-              </svg>
-            </div>
-            <div class="hero-card-tag">
-              <span class="dot"></span> Technician en route &middot; ETA 18 min
-            </div>
-          </div>
-        </div>
+        <figure class="hero-visual">
+          <img src="assets/dallas-skyline.jpg" alt="Dallas skyline at dusk">
+          <figcaption class="hero-photo-credit">
+            <a href="https://commons.wikimedia.org/wiki/File:Dallas_Skyline_at_Dusk.jpg" target="_blank" rel="noopener noreferrer">Dallas skyline photo by Matthew T Rader</a>
+            &middot;
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -85,49 +69,59 @@
         <header class="section-head">
           <span class="eyebrow">What we do</span>
           <h2>Our Mobile Services</h2>
-          <p>Everything your car needs, delivered to your location with professional tools and genuine parts.</p>
+          <p>Mobile auto repair and maintenance. Call to confirm service availability and vehicle compatibility.</p>
         </header>
 
         <div class="services-grid">
           <article class="card service-card">
-            <div class="icon">&#128269;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5M8 10.8h5.6M10.8 8v5.6"/></svg></div>
             <h3>Engine Diagnostics</h3>
             <p>Full computer scan to read fault codes and pinpoint problems before you spend a dime on repairs.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#128295;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.2 6.1a5 5 0 0 0 6.3 6.3L12 20.9a2.8 2.8 0 0 1-4-4l8.5-8.5a5 5 0 0 0 6.3-6.3l-3.1 3.1-3.5-.7-.7-3.5z"/></svg></div>
             <h3>General Repairs</h3>
             <p>Brakes, belts, alternators, starters, sensors, and suspension parts fixed on the spot.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#128738;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.2S6.2 10 6.2 14.5a5.8 5.8 0 0 0 11.6 0C17.8 10 12 3.2 12 3.2Z"/><path d="M9.3 15.1a2.8 2.8 0 0 0 2.8 2.8"/></svg></div>
             <h3>Oil &amp; Fluid Service</h3>
             <p>Oil and filter changes, coolant, brake fluid, transmission fluid, and top-ups.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#128267;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="14" rx="2"/><path d="M8 6.5V4h8v2.5M7 13h3M8.5 11.5v3M15 13h2"/></svg></div>
             <h3>Battery Service</h3>
-            <p>Testing, jump starts, and battery replacement, often done in under 20 minutes.</p>
+            <p>Battery testing, jump starts, and replacement. Call to confirm availability and vehicle fitment.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#9881;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.2"/><path d="m5.9 5.9 2.3 2.3m7.6 7.6 2.3 2.3m0-12.2-2.3 2.3m-7.6 7.6-2.3 2.3"/></svg></div>
             <h3>Tire Service</h3>
-            <p>Flat repair, tire replacement, rotation, balancing, and pressure checks.</p>
+            <p>Tire pressure checks and tire pressure monitoring system (TPMS) sensor programming.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#128666;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6.5h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="2"/><circle cx="18" cy="18.5" r="2"/></svg></div>
             <h3>Roadside Assistance</h3>
             <p>Emergency help for breakdowns, lockouts, dead batteries, and fuel delivery.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#10052;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></div>
+            <h3>Vehicle Lockout Assistance</h3>
+            <p>Help regaining access to your vehicle when the keys are locked inside. Proof of ownership or authorization is required.</p>
+          </article>
+          <article class="card service-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="4.3"/><path d="m11 11 9.5 9.5m-4-4 2-2m-5-1 2-2"/></svg></div>
+            <h3>Car Keys &amp; Key Fobs</h3>
+            <p>Key fob battery replacement; spare and replacement keys; key fob, transponder, and supported smart-key programming; lost-key replacement; and vehicle compatibility checks. Availability depends on vehicle make, model, and year. Proof of authorization is required.</p>
+          </article>
+          <article class="card service-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5v19M4 7l16 10M4 17 20 7M8.5 4.5 12 7l3.5-2.5M8.5 19.5 12 17l3.5 2.5M3.5 10 7 12l-3.5 2m17-4L17 12l3.5 2"/></svg></div>
             <h3>A/C &amp; Heating</h3>
             <p>Refrigerant recharge, leak detection, and heater core and blower motor repair.</p>
           </article>
           <article class="card service-card">
-            <div class="icon">&#128203;</div>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4H5a2 2 0 0 0-2 2v14h18V6a2 2 0 0 0-2-2h-3M8 3h8v4H8zM7 13l3 3 7-7"/></svg></div>
             <h3>Pre-Purchase Inspection</h3>
-            <p>A detailed 100-point check before you buy a used car, with a written report.</p>
+            <p>Pre-purchase vehicle inspection. Call to discuss the inspection scope and available findings.</p>
           </article>
         </div>
       </div>
@@ -139,29 +133,29 @@
         <header class="section-head">
           <span class="eyebrow">Simple process</span>
           <h2>How It Works</h2>
-          <p>From booking to a finished repair in four easy steps.</p>
+          <p>Call to discuss your vehicle, service needs, and availability.</p>
         </header>
 
         <ol class="steps">
           <li class="step">
             <span class="step-num">1</span>
-            <h3>Book online or call</h3>
-            <p>Tell us your car, the problem, and where you are.</p>
+            <h3>Call to get started</h3>
+            <p>Tell us about your vehicle and the service you need.</p>
           </li>
           <li class="step">
             <span class="step-num">2</span>
-            <h3>We confirm a time</h3>
-            <p>Get a clear arrival window and a fixed upfront estimate.</p>
+            <h3>Check availability</h3>
+            <p>Confirm service for your address and discuss timing by phone.</p>
           </li>
           <li class="step">
             <span class="step-num">3</span>
-            <h3>Mechanic arrives</h3>
-            <p>Our certified technician comes to your location with full tools.</p>
+            <h3>Review the estimate</h3>
+            <p>Discuss the service and estimate before deciding how to proceed.</p>
           </li>
           <li class="step">
             <span class="step-num">4</span>
-            <h3>Fixed &amp; tested</h3>
-            <p>We repair, test drive if needed, and walk you through the results.</p>
+            <h3>Arrange your service</h3>
+            <p>Call to confirm next steps for your vehicle and location.</p>
           </li>
         </ol>
       </div>
@@ -171,52 +165,35 @@
     <section id="pricing" class="section">
       <div class="container">
         <header class="section-head">
-          <span class="eyebrow">Transparent pricing</span>
-          <h2>Simple, Honest Pricing</h2>
-          <p>No hidden fees. You approve every estimate before any work begins.</p>
+          <span class="eyebrow">Service estimates</span>
+          <h2>Discuss an estimate</h2>
+          <p>Call with your vehicle and service details to discuss an estimate. Cost depends on the vehicle and work requested.</p>
         </header>
-
-        <div class="pricing-grid">
-          <article class="card price-card">
-            <h3>Diagnostic</h3>
-            <div class="price"><span>$</span>49</div>
-            <p class="price-note">Starting price</p>
-            <ul>
-              <li>Full computer scan</li>
-              <li>Written findings report</li>
-              <li>Repair quote included</li>
-            </ul>
-            <a href="#contact" class="btn btn-outline btn-block">Choose Plan</a>
-          </article>
-
-          <article class="card price-card featured">
-            <span class="ribbon">Most popular</span>
-            <h3>Standard Service</h3>
-            <div class="price"><span>$</span>129</div>
-            <p class="price-note">Oil change + inspection</p>
-            <ul>
-              <li>Oil &amp; filter change</li>
-              <li>Multi-point inspection</li>
-              <li>Fluid top-up</li>
-              <li>Tire pressure check</li>
-            </ul>
-            <a href="#contact" class="btn btn-primary btn-block">Choose Plan</a>
-          </article>
-
-          <article class="card price-card">
-            <h3>Roadside Call-Out</h3>
-            <div class="price"><span>$</span>79</div>
-            <p class="price-note">Dispatch fee</p>
-            <ul>
-              <li>Jump start or battery swap</li>
-              <li>Flat tire change</li>
-              <li>Fuel delivery</li>
-              <li>Available 24/7</li>
-            </ul>
-            <a href="#contact" class="btn btn-outline btn-block">Choose Plan</a>
-          </article>
+        <div class="estimate-callout">
+          <span class="estimate-mark" aria-hidden="true"></span>
+          <p>Ask about the service and estimate before deciding how to proceed.</p>
+          <a href="tel:+13322661931" class="btn btn-primary">Call (332) 266-1931</a>
         </div>
-        <p class="fine-print">Parts and labor are quoted separately. Prices vary by vehicle make and model.</p>
+      </div>
+    </section>
+
+    <!-- Service areas -->
+    <section id="service-areas" class="section">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Service availability</span>
+          <h2>Check service for your address</h2>
+          <p>Dallas, North DFW, and Mid-Cities / Fort Worth are geographic reference points, not guaranteed coverage. Call to confirm availability at your specific address.</p>
+        </header>
+        <div class="service-area-guides">
+          <article><span aria-hidden="true">01</span><h3>Dallas</h3></article>
+          <article><span aria-hidden="true">02</span><h3>North DFW</h3></article>
+          <article><span aria-hidden="true">03</span><h3>Mid-Cities / Fort Worth</h3></article>
+        </div>
+        <div class="service-area-action">
+          <p>Address-specific availability must be confirmed by phone.</p>
+          <a href="tel:+13322661931" class="btn btn-primary">Call (332) 266-1931</a>
+        </div>
       </div>
     </section>
 
@@ -231,19 +208,19 @@
         <div class="faq">
           <details>
             <summary>What areas do you cover?</summary>
-            <p>We serve the city and surrounding suburbs within a 30-mile radius. Call us to confirm your address.</p>
+            <p>Call (332) 266-1931 with your address to confirm whether service is available at your location.</p>
           </details>
           <details>
-            <summary>Do you use genuine parts?</summary>
-            <p>Yes. We use OEM or high-quality equivalent parts, and we always explain your options before installing anything.</p>
+            <summary>Can I ask about parts?</summary>
+            <p>Parts options depend on the vehicle and repair. Call to discuss them before service.</p>
           </details>
           <details>
             <summary>Do I need to be present?</summary>
-            <p>It is helpful, but not required. We can work with you on the phone and leave keys in a safe spot if you prefer.</p>
+            <p>Please call to discuss access to the vehicle and handoff arrangements before service.</p>
           </details>
           <details>
-            <summary>Do you offer a warranty?</summary>
-            <p>All labor is covered by a 12-month, 12,000-mile warranty.</p>
+            <summary>How do I check availability?</summary>
+            <p>Call (332) 266-1931 with your address and vehicle details to ask about current service availability.</p>
           </details>
         </div>
       </div>
@@ -253,37 +230,81 @@
     <section id="contact" class="section contact">
       <div class="container contact-grid">
         <div class="contact-info">
-          <span class="eyebrow eyebrow-light">Book a visit</span>
-          <h2>Ready when you are</h2>
-          <p>Send us the details and we will confirm your appointment within 15 minutes.</p>
+          <span class="eyebrow eyebrow-light">Call is the fastest way to reach us</span>
+          <h2>Call to discuss your service</h2>
+          <p>Call to confirm availability for your address, discuss your vehicle, and ask about an estimate. The optional online request form is disabled until a booking endpoint is configured.</p>
           <ul class="contact-list">
-            <li><strong>Phone:</strong> <a href="tel:+10000000000">(000) 000-0000</a></li>
-            <li><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
-            <li><strong>Hours:</strong> Mon&ndash;Sun, 7:00 AM &ndash; 9:00 PM</li>
+            <li><strong>Phone:</strong> <a href="tel:+13322661931">(332) 266-1931</a></li>
+            <li><strong>Service area:</strong> <span>Call to confirm for your address</span></li>
           </ul>
         </div>
 
-        <form class="booking-form" id="booking-form" novalidate>
+        <form class="booking-form" id="booking-form" data-endpoint="" novalidate>
+          <p class="form-intro">Optional service request &mdash; not an appointment confirmation.</p>
           <div class="form-row">
             <label>
               Full name
-              <input type="text" name="name" required autocomplete="name" placeholder="Jane Doe">
+              <input type="text" name="name" required autocomplete="name" maxlength="100" placeholder="Your name" data-i18n-placeholder="Your name">
             </label>
             <label>
               Phone
-              <input type="tel" name="phone" required autocomplete="tel" placeholder="(000) 000-0000">
+              <input type="tel" name="phone" required autocomplete="tel" inputmode="tel" pattern="(?:\+?1[\s.\-]?)?(?:\([2-9][0-9]{2}\)|[2-9][0-9]{2})[\s.\-]?[2-9][0-9]{2}[\s.\-]?[0-9]{4}" placeholder="Your phone number" data-i18n-placeholder="Your phone number">
             </label>
           </div>
-          <div class="form-row">
+          <div class="vehicle-row">
             <label>
-              Vehicle (make, model, year)
-              <input type="text" name="vehicle" required placeholder="Toyota Camry 2018">
+              Vehicle year
+              <select name="year" id="vehicle-year" required>
+                <option value="">Select year</option>
+              </select>
             </label>
             <label>
-              Preferred date
-              <input type="date" name="date" required>
+              Vehicle make
+              <select name="make" id="vehicle-make" required disabled>
+                <option value="">Select make</option>
+              </select>
+            </label>
+            <label>
+              Vehicle model
+              <select name="model" id="vehicle-model" required disabled>
+                <option value="">Select year and make first</option>
+              </select>
             </label>
           </div>
+          <label class="vehicle-make-details" id="vehicle-make-details-field" hidden>
+            Unlisted make
+            <input type="text" name="makeDetails" id="vehicle-make-details" maxlength="80" autocomplete="off" placeholder="Enter vehicle make" data-i18n-placeholder="Enter vehicle make">
+          </label>
+          <label class="vehicle-model-details" id="vehicle-model-details-field" hidden>
+            Unlisted model / engine badge
+            <input type="text" name="modelDetails" id="vehicle-model-details" maxlength="100" autocomplete="off" placeholder="Enter vehicle model or engine badge" data-i18n-placeholder="Enter vehicle model or engine badge">
+          </label>
+          <div class="vehicle-row">
+            <label>
+              Trim / variant (optional)
+              <select name="trim" id="vehicle-trim">
+                <option value="">Select trim / variant</option>
+              </select>
+            </label>
+            <label>
+              Body type (optional)
+              <select name="bodyType" id="vehicle-body-type">
+                <option value="">Select body type</option>
+              </select>
+            </label>
+            <label>
+              Fuel type (optional)
+              <select name="fuelType" id="vehicle-fuel-type">
+                <option value="">Select fuel type</option>
+              </select>
+            </label>
+          </div>
+          <p class="vehicle-status" id="vehicle-status" role="status" aria-live="polite"></p>
+          <p class="field-note" data-i18n-source="Vehicle lists are provided by NHTSA vPIC and may be unavailable or incomplete. If a list does not load or your vehicle is not listed, choose Other / Not Listed and enter the make and model manually. Trim and fuel details are optional; verify any suggested fuel type.">Vehicle lists are provided by NHTSA vPIC and may be unavailable or incomplete. If a list does not load or your vehicle is not listed, choose Other / Not Listed and enter the make and model manually. Trim and fuel details are optional; verify any suggested fuel type.</p>
+          <label>
+            Preferred date (request only)
+            <input type="date" name="date" required>
+          </label>
           <label>
             Service needed
             <select name="service" required>
@@ -292,17 +313,28 @@
               <option>General Repairs</option>
               <option>Oil &amp; Fluid Service</option>
               <option>Battery Service</option>
-              <option>Tire Service</option>
+              <option>Tire Pressure Check</option>
+              <option>TPMS Sensor Programming</option>
               <option>Roadside Assistance</option>
+              <option>Vehicle Lockout Assistance</option>
+              <option>Key Fob Battery Replacement</option>
+              <option>Spare or Replacement Car Key</option>
+              <option>Key Fob Programming</option>
+              <option>Transponder Key Programming</option>
+              <option>Smart Key Programming (Supported Vehicles)</option>
+              <option>Lost Car Key Replacement</option>
+              <option>Key and Vehicle Compatibility Check</option>
               <option>A/C &amp; Heating</option>
               <option>Pre-Purchase Inspection</option>
             </select>
           </label>
           <label>
             Location &amp; details
-            <textarea name="details" rows="4" placeholder="Address, what's wrong, any warning lights..."></textarea>
+            <textarea name="details" rows="4" placeholder="DFW service address, unlisted vehicle details, what's wrong, any warning lights..." data-i18n-placeholder="DFW service address, unlisted vehicle details, what's wrong, any warning lights..."></textarea>
           </label>
-          <button type="submit" class="btn btn-primary btn-block">Request Appointment</button>
+          <p class="booking-config-status" id="booking-config-status" role="status" aria-live="polite"></p>
+          <a class="booking-call-link" href="tel:+13322661931">Call (332) 266-1931 instead</a>
+          <button type="submit" class="btn btn-primary btn-block" disabled>Online request unavailable</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -312,25 +344,54 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a href="#top" class="logo logo-light">Mobile<strong>Mechanic</strong></a>
+        <a href="#top" class="logo logo-light">
+          <img class="brand-logo" src="assets/dfw-autotech-logo-footer.png" alt="DFW AutoTech">
+        </a>
         <p>Professional car repair, delivered to your door.</p>
       </div>
       <div>
         <h4>Quick links</h4>
         <a href="#services">Services</a>
-        <a href="#pricing">Pricing</a>
+        <a href="#pricing">Estimates</a>
+        <a href="#service-areas">Service Areas</a>
         <a href="#faq">FAQ</a>
       </div>
       <div>
         <h4>Contact</h4>
-        <a href="tel:+10000000000">(000) 000-0000</a>
-        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="tel:+13322661931">(332) 266-1931</a>
       </div>
     </div>
     <div class="container copyright">
-      &copy; <span id="year"></span> Mobile Mechanic. All rights reserved.
+      &copy; <span id="year"></span> dfwautotech.com. All rights reserved.
     </div>
   </footer>
+
+  <div class="support-chat">
+    <section class="chat-panel" id="support-panel" aria-label="Automated support chat" hidden>
+      <header class="chat-header">
+        <div>
+          <strong>dfwautotech.com Support</strong>
+          <span>Automated FAQ assistant</span>
+        </div>
+        <button class="chat-close" type="button" aria-label="Close support chat">&times;</button>
+      </header>
+      <p class="chat-disclaimer">This chat uses preset answers only. Messages are not sent to a person. Call (332) 266-1931 for personal help.</p>
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div class="chat-prompts" aria-label="Suggested questions">
+        <button type="button">What areas do you serve?</button>
+        <button type="button">What key services do you offer?</button>
+        <button type="button">Talk to a mechanic</button>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <label class="sr-only" for="chat-input">Type your question</label>
+        <input id="chat-input" name="message" type="text" maxlength="500" autocomplete="off" placeholder="Type your question..." data-i18n-placeholder="Type your question..." required>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </section>
+    <button class="chat-launcher" type="button" aria-label="Open support chat" aria-expanded="false" aria-controls="support-panel">
+      <span aria-hidden="true">&#128172;</span> Help
+    </button>
+  </div>
 
   <script src="js/main.js"></script>
 </body>
