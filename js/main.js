@@ -416,39 +416,13 @@
   const modelCache = new Map();
   let makeRequestId = 0;
   let modelRequestId = 0;
-  const excludedCommercialMakes = new Set([
-    "AUTOCAR",
-    "BLUE BIRD",
-    "BOBCAT",
-    "CATERPILLAR",
-    "CASE",
-    "COLLINS BUS",
-    "E-ONE",
-    "FREIGHTLINER",
-    "GILLIG",
-    "HINO",
-    "IC BUS",
-    "INTERNATIONAL",
-    "JCB",
-    "JLG",
-    "JOHN DEERE",
-    "KENWORTH",
-    "KOMATSU",
-    "KUBOTA",
-    "MACK",
-    "NAVISTAR",
-    "NEW FLYER",
-    "NEW HOLLAND",
-    "NOVA BUS",
-    "OSH KOSH",
-    "OSHKOSH",
-    "ORION BUS",
-    "PETERBILT",
-    "PREVOST",
-    "TEREX",
-    "THOMAS BUILT BUSES",
-    "WESTERN STAR",
-    "WORKHORSE"
+  // Curated everyday U.S. makes. Customers can enter other makes manually.
+  const commonVehicleMakes = new Set([
+    "ACURA", "AUDI", "BMW", "BUICK", "CADILLAC", "CHEVROLET", "CHRYSLER",
+    "DODGE", "FORD", "GENESIS", "GMC", "HONDA", "HYUNDAI", "INFINITI",
+    "JEEP", "KIA", "LEXUS", "LINCOLN", "MAZDA", "MERCEDES-BENZ", "MINI",
+    "MITSUBISHI", "NISSAN", "RAM", "SUBARU", "TESLA", "TOYOTA",
+    "VOLKSWAGEN", "VOLVO"
   ]);
   const excludedCommercialModels = [
     /^f[- ]?(?:250|350|450|550|650|750|5[0-9]0|6[0-9]0|7[0-9]0)(?:\s*(?:super\s*duty|sd))?\b/i,
@@ -726,6 +700,7 @@
   }
 
   function displayMakeName(name) {
+    if (name === "MERCEDES-BENZ") return "Mercedes-Benz";
     const acronyms = new Set(["BMW", "GMC", "FIAT", "MINI", "RAM", "KIA", "BYD"]);
     return name.split(/\s+/).map((part) => {
       const upper = part.toUpperCase();
@@ -737,17 +712,6 @@
 
   function isCommercialModel(model) {
     return excludedCommercialModels.some((pattern) => pattern.test(model));
-  }
-
-  function isCommercialMake(name) {
-    const normalizedName = name.toUpperCase().replace(/[^A-Z0-9]+/g, " ").trim();
-    return [...excludedCommercialMakes].some((make) => {
-      const normalizedMake = make.replace(/[^A-Z0-9]+/g, " ").trim();
-      return normalizedName === normalizedMake ||
-        normalizedName.startsWith(`${normalizedMake} `) ||
-        normalizedName.includes(` ${normalizedMake} `) ||
-        normalizedName.endsWith(` ${normalizedMake}`);
-    });
   }
 
   async function loadMakes(year) {
@@ -770,20 +734,18 @@
           fetchNhtsaResults(`GetMakesForVehicleType/truck?year=${year}&format=json`)
         ]);
         const uniqueMakes = new Map();
-        results.flat().forEach((item) => {
-          if (!item.MakeId || !item.MakeName) return;
-          const makeName = item.MakeName.toUpperCase();
-          uniqueMakes.set(makeName, { id: item.MakeId, name: makeName });
-        });
-        truckResults.forEach((item) => {
-          if (!item.MakeId || !item.MakeName) return;
-          const makeName = item.MakeName.toUpperCase();
-          if (lightPickupModelsByMake[makeName]) {
+        function addMake(item, trucksOnly = false) {
+          if (!item.MakeId || typeof item.MakeName !== "string") return;
+          const makeName = item.MakeName.trim().toUpperCase();
+          if (!commonVehicleMakes.has(makeName) ||
+              (trucksOnly && !Object.hasOwn(lightPickupModelsByMake, makeName))) return;
+          if (!uniqueMakes.has(makeName)) {
             uniqueMakes.set(makeName, { id: item.MakeId, name: makeName });
           }
-        });
+        }
+        results.flat().forEach((item) => addMake(item));
+        truckResults.forEach((item) => addMake(item, true));
         makes = [...uniqueMakes.values()]
-          .filter((make) => !isCommercialMake(make.name))
           .sort((a, b) => a.name.localeCompare(b.name));
         makeCache.set(cacheKey, makes);
       }
