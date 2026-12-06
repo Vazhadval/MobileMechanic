@@ -1,0 +1,11 @@
+# Connect Google Calendar to DFW AutoTech
+
+Online bookings are off until an appointment schedule is configured. The public page keeps the phone option available; it does not show sample times or collect customer data while offline.
+
+1. In Google Calendar on a computer, choose **Create → Appointment schedule**. Use the Dallas time zone (`America/Chicago`). Set the actual online booking hours separately from phone coverage, appointment duration, minimum notice, and a buffer for travel.
+2. Choose the calendar that should receive bookings. Turn on **Check calendars for availability** and select the eligible work/personal calendars whose busy times should block booking. Set relevant events to **Busy**. Checking additional calendars or using a secondary calendar may require an eligible plan.
+3. On the booking form, use the built-in name/email and add the minimum fields you need: phone, service address or ZIP, vehicle year/make/model as one field, and requested service. Describe the visit scope, pricing/estimate terms, service area, and cancellation policy in the schedule. Don't add a private home address or sensitive vehicle/payment fields.
+4. Under **Booking pages → Sharing options → Website embed → Inline booking page**, copy just the iframe's `src` URL (not the full HTML). Paste that HTTPS URL into `data-google-appointment-url=""` on `#book-online` in `index.html`. This must be the public appointment page on `calendar.google.com/calendar/appointments/schedules/…`, not a share link to your actual calendar. No API key or account password goes in the repo.
+5. Preview the public page in a signed-out browser, compare desktop and mobile, and place a test appointment with your own test details. Verify it appears in the correct calendar and blocks that slot, and that an existing **Busy** event blocks its time. Cancel the test and check that the slot becomes bookable again. Check the public booking page shows only the profile name/photo you intend customers to see. To switch booking off, clear the attribute and redeploy.
+
+[Google: create an appointment schedule](https://support.google.com/calendar/answer/10729749) · [Google: embed the appointment page](https://support.google.com/calendar/answer/10733297)
