@@ -172,9 +172,36 @@
     });
   }
 
-  document.querySelectorAll(".language-option").forEach((button) => {
-    button.addEventListener("click", () => applyLanguage(button.dataset.language));
+  // Keep the selected language when following links between the three site pages.
+  const buttons = document.querySelectorAll(".language-option");
+  function updateServiceLinks(language) {
+    document.querySelectorAll("a[href]").forEach((link) => {
+      const href = link.getAttribute("href");
+      const match = href.match(/^(index|mobile-diagnostics|pre-purchase-inspection)\.html(?:\?lang=es)?(#[^\s]*)?$/);
+      if (!match) return;
+      link.setAttribute("href", match[1] + ".html" + (language === "es" ? "?lang=es" : "") + (match[2] || ""));
+    });
+  }
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const language = button.dataset.language;
+      applyLanguage(language);
+      updateServiceLinks(language);
+      const url = new URL(window.location.href);
+      if (language === "es") url.searchParams.set("lang", "es");
+      else url.searchParams.delete("lang");
+      if (url.href !== window.location.href) {
+        try { window.history.replaceState(window.history.state, "", url.href); }
+        catch { /* Navigation links still carry the language for local file previews. */ }
+      }
+    });
   });
 
-  applyLanguage(document.documentElement.lang);
+  if (new URLSearchParams(window.location.search).get("lang") === "es") {
+    document.querySelector('.language-option[data-language="es"]')?.click();
+  } else {
+    applyLanguage(document.documentElement.lang);
+    updateServiceLinks(document.documentElement.lang);
+  }
 })();
