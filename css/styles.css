@@ -329,50 +329,68 @@ p { margin: 0 0 1em; }
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1px;
+  overflow: hidden;
+  background: #364558;
+  border: 1px solid #364558;
+  border-top: 2px solid var(--amber);
+  border-radius: var(--radius);
 }
-.service-card {
-  min-height: 225px;
-  padding: 1.55rem;
-  border-radius: 14px;
-  box-shadow: 0 5px 18px rgba(16, 28, 45, 0.045);
+
+.services-grid .service-card {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-content: start;
+  align-items: start;
+  gap: 0.4rem 0.95rem;
+  min-width: 0;
+  padding: clamp(1.05rem, 2.5vw, 1.85rem);
+  border: 0;
+  border-radius: 0;
+  background: var(--ink);
+  box-shadow: none;
+  transform: none;
+  transition: none;
 }
-.service-card::before {
-  right: auto;
-  left: 1.55rem;
-  width: 42px;
-  background: var(--amber);
-}
-.service-card:hover { border-color: #e8c994; box-shadow: 0 16px 34px rgba(16, 28, 45, 0.1); }
-.service-card h3 { margin-bottom: 0.55rem; font-size: 1.1rem; }
-.service-card p {
-  color: var(--muted);
+.services-grid .service-card::before { content: none; }
+.services-grid .service-card h3 {
+  grid-column: 2;
   margin: 0;
-  font-size: 0.95rem;
+  color: var(--white);
+  font-size: 1.1rem;
+  line-height: 1.35;
 }
-.icon {
+.services-grid .service-card p {
+  grid-column: 2;
+  margin: 0;
+  color: #d2dbe7;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.services-grid .icon {
+  grid-column: 1;
+  grid-row: 1 / span 2;
   display: grid;
   place-items: center;
-  width: 46px;
-  height: 46px;
-  margin-bottom: 1.15rem;
-  border: 1px solid #f1dfbf;
-  border-radius: 12px;
-  background: #fffaf1;
-  color: #b66b08;
-  transition: transform 0.25s ease, background 0.25s ease;
+  width: 2.2rem;
+  height: 2.2rem;
+  color: var(--amber);
 }
-.icon svg {
-  width: 24px;
-  height: 24px;
+.services-grid .icon svg {
+  width: 1.75rem;
+  height: 1.75rem;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.7;
+  stroke-width: 1.75;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.service-card:hover .icon { transform: translateY(-2px); background: #fff1d8; }
+@media (min-width: 760px) {
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 /* Steps */
 .steps {
