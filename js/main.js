@@ -1,8 +1,8 @@
 (function () {
   const translations = {
     "Starting prices for common services": "Precios iniciales de servicios comunes",
-    "Daytime visits within 15 road miles of The Colony include the trip.": "Las visitas diurnas dentro de 15 millas por carretera desde The Colony incluyen el desplazamiento.",
-    "Prices shown are starting rates. Longer trips, after-hours visits, vehicle requirements, or extra work can change the total. We confirm the price before dispatch.": "Los precios indicados son iniciales. La distancia, las visitas fuera del horario diurno, los requisitos del vehículo o el trabajo adicional pueden cambiar el total. Confirmamos el precio antes de salir.",
+    "Daytime travel is included for visits within 15 road miles of The Colony. We serve the wider Dallas–Fort Worth metroplex; longer trips and after-hours service may have additional costs, quoted before dispatch.": "El traslado está incluido en las visitas diurnas dentro de 15 millas por carretera desde The Colony. También atendemos el área metropolitana más amplia de Dallas–Fort Worth; los viajes más largos y el servicio fuera del horario diurno pueden tener costos adicionales, que se cotizan antes del despacho.",
+    "Prices shown are starting rates. Longer trips, after-hours service, vehicle-specific requirements, or additional work may change the total. Any additional cost is quoted and confirmed before dispatch.": "Los precios indicados son iniciales. Los viajes más largos, el servicio fuera del horario diurno, los requisitos específicos del vehículo o el trabajo adicional pueden cambiar el total. Todo costo adicional se cotiza y confirma antes del despacho.",
     "Call with your ZIP code and vehicle details for a quote.": "Llame con su código postal y los datos de su vehículo para pedir un presupuesto.",
     "Mobile diagnostics": "Diagnóstico a domicilio",
     "From $119": "Desde $119",
@@ -26,7 +26,7 @@
     "Service Areas": "Zonas de servicio",
     "FAQ": "Preguntas frecuentes",
     "Call Now": "Llamar ahora",
-    "Dallas–Fort Worth · Call to confirm availability": "Dallas–Fort Worth · Llame para confirmar disponibilidad",
+    "24/7 service across Dallas–Fort Worth · Call to confirm your address and ETA": "Servicio 24/7 en Dallas–Fort Worth · Llame para confirmar su dirección y la hora estimada de llegada",
     "View Services": "Ver servicios",
     "Mobile": "Móvil",
     "On-site service": "Servicio en su ubicación",
@@ -41,7 +41,7 @@
     "Repairs at your location": "Reparaciones donde usted esté",
     "Home, work, or roadside": "En casa, en el trabajo o en carretera",
     "Mobile mechanic in Dallas–Fort Worth": "Mecánico móvil en Dallas–Fort Worth",
-    "Mobile auto repair at your location. Call to discuss your vehicle and confirm service for your address.": "Reparación móvil de autos en su ubicación. Llame para hablar sobre su vehículo y confirmar el servicio en su dirección.",
+    "24/7 mobile mechanic service across the Dallas–Fort Worth metroplex. Typical arrival is roughly one hour from your call when available; timing varies by location, traffic, and workload and is not guaranteed. Call to confirm service at your address and your ETA.": "Servicio de mecánica móvil 24/7 en toda el área metropolitana de Dallas–Fort Worth. Cuando hay disponibilidad, la llegada suele tardar aproximadamente una hora desde su llamada; el tiempo varía según la ubicación, el tráfico y la carga de trabajo, y no está garantizado. Llame para confirmar el servicio en su dirección y la hora estimada de llegada.",
     "Call (332) 256-1931": "Llame al (332) 256-1931",
     "Call (332) 256-1931 instead": "Llame al (332) 256-1931",
     "Call to confirm availability": "Llame para confirmar disponibilidad",
@@ -106,7 +106,7 @@
     "Parts and labor are quoted separately. Prices vary by vehicle make and model.": "Los repuestos y la mano de obra se cotizan por separado. Los precios varían según la marca y el modelo del vehículo.",
     "Service availability": "Disponibilidad del servicio",
     "Check service for your address": "Consulte si hay servicio para su dirección",
-    "Dallas, North DFW, and Mid-Cities / Fort Worth are geographic reference points, not guaranteed coverage. Call to confirm availability at your specific address.": "Dallas, North DFW y Mid-Cities / Fort Worth son referencias geográficas, no una garantía de cobertura. Llame para confirmar disponibilidad en su dirección específica.",
+    "24/7 mobile mechanic service across the Dallas–Fort Worth metroplex. Call to confirm service at your specific address and your ETA. Typical arrival is roughly one hour from your call when available; timing varies by location, traffic, and workload and is not guaranteed.": "Servicio de mecánica móvil 24/7 en toda el área metropolitana de Dallas–Fort Worth. Llame para confirmar el servicio en su dirección específica y la hora estimada de llegada. Cuando hay disponibilidad, la llegada suele tardar aproximadamente una hora desde su llamada; el tiempo varía según la ubicación, el tráfico y la carga de trabajo, y no está garantizado.",
     "Dallas": "Dallas",
     "North DFW": "Norte de DFW",
     "Mid-Cities / Fort Worth": "Mid-Cities / Fort Worth",
@@ -114,8 +114,8 @@
     "Call to confirm whether mobile service is available at your location. Coverage and availability are confirmed by phone.": "Llame para confirmar si hay servicio móvil en su ubicación. La cobertura y la disponibilidad se confirman por teléfono.",
     "Check availability": "Consulte la disponibilidad",
     "How do I check availability?": "¿Cómo consulto la disponibilidad?",
-    "Call (332) 256-1931 with your address and vehicle details to ask about current service availability.": "Llame al (332) 256-1931 con su dirección y los datos del vehículo para consultar la disponibilidad actual.",
-    "Call (332) 256-1931 with your address to confirm whether service is available at your location.": "Llame al (332) 256-1931 con su dirección para confirmar si hay servicio disponible en su ubicación.",
+    "Call (332) 256-1931 with your address and vehicle details to confirm service availability and your ETA. Typical arrival is roughly one hour from your call when available; timing varies by location, traffic, and workload and is not guaranteed.": "Llame al (332) 256-1931 con su dirección y los datos del vehículo para confirmar la disponibilidad del servicio y la hora estimada de llegada. Cuando hay disponibilidad, la llegada suele tardar aproximadamente una hora desde su llamada; el tiempo varía según la ubicación, el tráfico y la carga de trabajo, y no está garantizado.",
+    "24/7 mobile mechanic service across the Dallas–Fort Worth metroplex. Call (332) 256-1931 with your address to confirm service availability and your ETA. Typical arrival is roughly one hour from your call when available; timing varies by location, traffic, and workload and is not guaranteed.": "Servicio de mecánica móvil 24/7 en toda el área metropolitana de Dallas–Fort Worth. Llame al (332) 256-1931 con su dirección para confirmar la disponibilidad del servicio y la hora estimada de llegada. Cuando hay disponibilidad, la llegada suele tardar aproximadamente una hora desde su llamada; el tiempo varía según la ubicación, el tráfico y la carga de trabajo, y no está garantizado.",
     "Questions": "Preguntas",
     "Frequently Asked": "Preguntas frecuentes",
     "What areas do you cover?": "¿Qué zonas cubren?",
@@ -242,8 +242,6 @@
     "Call the mechanic": "Llamar al mecánico",
     "Hi! I have preset answers about services, estimates, and general information. I cannot send messages to a person. What would you like to know?": "¡Hola! Tengo respuestas predefinidas sobre servicios, presupuestos e información general. No puedo enviar mensajes a una persona. ¿Qué desea saber?",
     "I can’t receive messages for the mechanic. Call (332) 256-1931 to speak with them directly.": "No puedo recibir mensajes para el mecánico. Llame al (332) 256-1931 para hablar directamente.",
-    "Call (332) 256-1931 to confirm whether service is available for your address.": "Llame al (332) 256-1931 para confirmar si hay servicio disponible en su dirección.",
-    "Call (332) 256-1931 to confirm current availability. No business hours are listed here.": "Llame al (332) 256-1931 para confirmar la disponibilidad actual. Aquí no se indican horarios de atención.",
     "Call (332) 256-1931 with your vehicle and service details to discuss an estimate. Cost depends on the vehicle and work requested.": "Llame al (332) 256-1931 con los datos de su vehículo y servicio para consultar un presupuesto. El costo depende del vehículo y del trabajo solicitado.",
     "Key services include key fob battery replacement, spare or replacement keys, key fob/transponder programming, supported smart-key programming, lost-key replacement, and compatibility checks. Availability depends on vehicle make, model, and year; proof of authorization is required.": "Los servicios de llaves incluyen cambio de batería del control, duplicados o reemplazos, programación de controles y llaves con transponder, programación de llaves inteligentes compatibles, reemplazo de llaves perdidas y verificación de compatibilidad. La disponibilidad depende de la marca, el modelo y el año; se requiere comprobar autorización sobre el vehículo.",
     "Help regaining access to your vehicle when the keys are locked inside. Proof of ownership or authorization is required.": "Ayuda para recuperar el acceso a su vehículo cuando las llaves quedaron dentro. Se requiere comprobante de propiedad o autorización.",
@@ -345,8 +343,8 @@
 
     const description = document.querySelector('meta[name="description"]');
     description.content = language === "es"
-      ? "DFW AutoTech ofrece servicio de mecánica móvil en Dallas–Fort Worth. Llame para consultar sobre su vehículo y confirmar disponibilidad en su dirección."
-      : "DFW AutoTech provides mobile mechanic services in Dallas–Fort Worth. Call to discuss your vehicle and confirm availability at your address.";
+      ? "DFW AutoTech ofrece servicio de mecánica móvil 24/7 en toda el área metropolitana de Dallas–Fort Worth. Llame para confirmar el servicio en su dirección y la hora estimada de llegada."
+      : "DFW AutoTech provides 24/7 mobile mechanic service across the Dallas–Fort Worth metroplex. Call to confirm service at your address and your ETA.";
     document.title = language === "es"
       ? "dfwautotech.com | Mecánico móvil en Dallas-Fort Worth, TX"
       : "dfwautotech.com | Mobile Mechanic in Dallas-Fort Worth, TX";
@@ -417,13 +415,13 @@
     }
     if (matches("area", "areas", "where", "location", "dfw", "dallas", "fort worth", "service zone", "zona", "dónde", "donde", "ubicación", "ubicacion", "cobertura")) {
       return {
-        text: "Call (332) 256-1931 to confirm whether service is available for your address.",
+        text: "24/7 mobile mechanic service across the Dallas–Fort Worth metroplex. Call (332) 256-1931 with your address to confirm service availability and your ETA. Typical arrival is roughly one hour from your call when available; timing varies by location, traffic, and workload and is not guaranteed.",
         contact: true
       };
     }
     if (matches("hour", "hours", "open", "when", "time", "schedule", "horario", "hora", "abierto", "abren")) {
       return {
-        text: "Call (332) 256-1931 to confirm current availability. No business hours are listed here.",
+        text: "24/7 mobile mechanic service across the Dallas–Fort Worth metroplex. Call (332) 256-1931 with your address to confirm service availability and your ETA. Typical arrival is roughly one hour from your call when available; timing varies by location, traffic, and workload and is not guaranteed.",
         contact: true
       };
     }
