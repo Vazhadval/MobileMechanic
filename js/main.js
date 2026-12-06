@@ -27,8 +27,8 @@
     "Home, work, or roadside": "En casa, en el trabajo o en carretera",
     "Mobile mechanic in Dallas–Fort Worth": "Mecánico móvil en Dallas–Fort Worth",
     "Mobile auto repair at your location. Call to discuss your vehicle and confirm service for your address.": "Reparación móvil de autos en su ubicación. Llame para hablar sobre su vehículo y confirmar el servicio en su dirección.",
-    "Call (332) 266-1931": "Llame al (332) 266-1931",
-    "Call (332) 266-1931 instead": "Llame al (332) 266-1931",
+    "Call (332) 256-1931": "Llame al (332) 256-1931",
+    "Call (332) 256-1931 instead": "Llame al (332) 256-1931",
     "Call to confirm availability": "Llame para confirmar disponibilidad",
     "Call to confirm service": "Llame para confirmar el servicio",
     "Call to discuss": "Llame para consultar",
@@ -99,8 +99,8 @@
     "Call to confirm whether mobile service is available at your location. Coverage and availability are confirmed by phone.": "Llame para confirmar si hay servicio móvil en su ubicación. La cobertura y la disponibilidad se confirman por teléfono.",
     "Check availability": "Consulte la disponibilidad",
     "How do I check availability?": "¿Cómo consulto la disponibilidad?",
-    "Call (332) 266-1931 with your address and vehicle details to ask about current service availability.": "Llame al (332) 266-1931 con su dirección y los datos del vehículo para consultar la disponibilidad actual.",
-    "Call (332) 266-1931 with your address to confirm whether service is available at your location.": "Llame al (332) 266-1931 con su dirección para confirmar si hay servicio disponible en su ubicación.",
+    "Call (332) 256-1931 with your address and vehicle details to ask about current service availability.": "Llame al (332) 256-1931 con su dirección y los datos del vehículo para consultar la disponibilidad actual.",
+    "Call (332) 256-1931 with your address to confirm whether service is available at your location.": "Llame al (332) 256-1931 con su dirección para confirmar si hay servicio disponible en su ubicación.",
     "Questions": "Preguntas",
     "Frequently Asked": "Preguntas frecuentes",
     "What areas do you cover?": "¿Qué zonas cubren?",
@@ -198,14 +198,14 @@
     "Online request unavailable": "Solicitud en línea no disponible",
     "Send service request": "Enviar solicitud de servicio",
     "Sending request...": "Enviando solicitud...",
-    "Online service requests are unavailable until a booking endpoint is configured. Call (332) 266-1931 instead.": "Las solicitudes en línea no están disponibles hasta configurar un servicio de recepción. Llame al (332) 266-1931.",
-    "The booking endpoint is invalid. Online requests are disabled. Call (332) 266-1931 instead.": "La dirección del servicio de recepción no es válida. Las solicitudes en línea están desactivadas. Llame al (332) 266-1931.",
+    "Online service requests are unavailable until a booking endpoint is configured. Call (332) 256-1931 instead.": "Las solicitudes en línea no están disponibles hasta configurar un servicio de recepción. Llame al (332) 256-1931.",
+    "The booking endpoint is invalid. Online requests are disabled. Call (332) 256-1931 instead.": "La dirección del servicio de recepción no es válida. Las solicitudes en línea están desactivadas. Llame al (332) 256-1931.",
     "Please fill in all required fields.": "Complete todos los campos obligatorios.",
     "Please enter a valid phone number.": "Ingrese un número de teléfono válido.",
-    "Unable to send your request right now. Please call (332) 266-1931.": "No se pudo enviar su solicitud. Llame al (332) 266-1931.",
-    "The service could not confirm receipt. No appointment has been made. Please call (332) 266-1931.": "El servicio no pudo confirmar la recepción. No se ha programado ninguna cita. Llame al (332) 266-1931.",
-    "Request received by the service provider. This is not an appointment confirmation. Call (332) 266-1931 to confirm availability and timing.": "El proveedor recibió la solicitud. Esto no confirma una cita. Llame al (332) 266-1931 para confirmar disponibilidad y horario.",
-    "Request failed. Please review your details or call (332) 266-1931.": "No se pudo enviar la solicitud. Revise sus datos o llame al (332) 266-1931.",
+    "Unable to send your request right now. Please call (332) 256-1931.": "No se pudo enviar su solicitud. Llame al (332) 256-1931.",
+    "The service could not confirm receipt. No appointment has been made. Please call (332) 256-1931.": "El servicio no pudo confirmar la recepción. No se ha programado ninguna cita. Llame al (332) 256-1931.",
+    "Request received by the service provider. This is not an appointment confirmation. Call (332) 256-1931 to confirm availability and timing.": "El proveedor recibió la solicitud. Esto no confirma una cita. Llame al (332) 256-1931 para confirmar disponibilidad y horario.",
+    "Request failed. Please review your details or call (332) 256-1931.": "No se pudo enviar la solicitud. Revise sus datos o llame al (332) 256-1931.",
     "Professional car repair, delivered to your door.": "Reparación profesional de autos hasta su puerta.",
     "Quick links": "Enlaces rápidos",
     "Contact": "Contacto",
@@ -214,7 +214,7 @@
     "dfwautotech.com Support": "Soporte de dfwautotech.com",
     "Automated FAQ assistant": "Asistente automático de preguntas frecuentes",
     "Close support chat": "Cerrar chat de soporte",
-    "This chat uses preset answers only. Messages are not sent to a person. Call (332) 266-1931 for personal help.": "Este chat solo usa respuestas predefinidas. Los mensajes no se envían a una persona. Llame al (332) 266-1931 para recibir ayuda personal.",
+    "This chat uses preset answers only. Messages are not sent to a person. Call (332) 256-1931 for personal help.": "Este chat solo usa respuestas predefinidas. Los mensajes no se envían a una persona. Llame al (332) 256-1931 para recibir ayuda personal.",
     "Suggested questions": "Preguntas sugeridas",
     "What areas do you serve?": "¿Qué zonas cubren?",
     "What key services do you offer?": "¿Qué servicios de llaves ofrecen?",
@@ -226,16 +226,16 @@
     "Help": "Ayuda",
     "Call the mechanic": "Llamar al mecánico",
     "Hi! I have preset answers about services, estimates, and general information. I cannot send messages to a person. What would you like to know?": "¡Hola! Tengo respuestas predefinidas sobre servicios, presupuestos e información general. No puedo enviar mensajes a una persona. ¿Qué desea saber?",
-    "I can’t receive messages for the mechanic. Call (332) 266-1931 to speak with them directly.": "No puedo recibir mensajes para el mecánico. Llame al (332) 266-1931 para hablar directamente.",
-    "Call (332) 266-1931 to confirm whether service is available for your address.": "Llame al (332) 266-1931 para confirmar si hay servicio disponible en su dirección.",
-    "Call (332) 266-1931 to confirm current availability. No business hours are listed here.": "Llame al (332) 266-1931 para confirmar la disponibilidad actual. Aquí no se indican horarios de atención.",
-    "Call (332) 266-1931 with your vehicle and service details to discuss an estimate. Cost depends on the vehicle and work requested.": "Llame al (332) 266-1931 con los datos de su vehículo y servicio para consultar un presupuesto. El costo depende del vehículo y del trabajo solicitado.",
+    "I can’t receive messages for the mechanic. Call (332) 256-1931 to speak with them directly.": "No puedo recibir mensajes para el mecánico. Llame al (332) 256-1931 para hablar directamente.",
+    "Call (332) 256-1931 to confirm whether service is available for your address.": "Llame al (332) 256-1931 para confirmar si hay servicio disponible en su dirección.",
+    "Call (332) 256-1931 to confirm current availability. No business hours are listed here.": "Llame al (332) 256-1931 para confirmar la disponibilidad actual. Aquí no se indican horarios de atención.",
+    "Call (332) 256-1931 with your vehicle and service details to discuss an estimate. Cost depends on the vehicle and work requested.": "Llame al (332) 256-1931 con los datos de su vehículo y servicio para consultar un presupuesto. El costo depende del vehículo y del trabajo solicitado.",
     "Key services include key fob battery replacement, spare or replacement keys, key fob/transponder programming, supported smart-key programming, lost-key replacement, and compatibility checks. Availability depends on vehicle make, model, and year; proof of authorization is required.": "Los servicios de llaves incluyen cambio de batería del control, duplicados o reemplazos, programación de controles y llaves con transponder, programación de llaves inteligentes compatibles, reemplazo de llaves perdidas y verificación de compatibilidad. La disponibilidad depende de la marca, el modelo y el año; se requiere comprobar autorización sobre el vehículo.",
     "Help regaining access to your vehicle when the keys are locked inside. Proof of ownership or authorization is required.": "Ayuda para recuperar el acceso a su vehículo cuando las llaves quedaron dentro. Se requiere comprobante de propiedad o autorización.",
     "Tire-related services are limited to tire pressure checks and TPMS sensor programming.": "Los servicios de llantas se limitan a revisar la presión y programar sensores TPMS.",
-    "Online requests are disabled until a service endpoint is configured. Call (332) 266-1931 instead.": "Las solicitudes en línea están desactivadas hasta configurar un servicio de recepción. Llame al (332) 266-1931.",
+    "Online requests are disabled until a service endpoint is configured. Call (332) 256-1931 instead.": "Las solicitudes en línea están desactivadas hasta configurar un servicio de recepción. Llame al (332) 256-1931.",
     "Services include diagnostics, general repairs, oil and fluids, battery service, tire pressure and TPMS, roadside assistance, vehicle lockout assistance, car keys and fobs, A/C and heating, and pre-purchase inspections.": "Ofrecemos diagnóstico, reparaciones generales, aceite y fluidos, servicio de batería, presión de llantas y TPMS, asistencia en carretera, asistencia para apertura de vehículos, llaves y controles, aire acondicionado y calefacción, e inspecciones antes de la compra.",
-    "I only have preset answers about listed services and general information. Messages here are not sent to a person. Call (332) 266-1931 for anything that needs a direct response.": "Solo tengo respuestas predefinidas sobre los servicios e información general. Los mensajes no se envían a una persona. Llame al (332) 266-1931 si necesita una respuesta directa."
+    "I only have preset answers about listed services and general information. Messages here are not sent to a person. Call (332) 256-1931 for anything that needs a direct response.": "Solo tengo respuestas predefinidas sobre los servicios e información general. Los mensajes no se envían a una persona. Llame al (332) 256-1931 si necesita una respuesta directa."
   };
 
   const toggle = document.querySelector(".nav-toggle");
@@ -379,7 +379,7 @@
     if (!configuredEndpoint) {
       return {
         url: "",
-        message: "Online service requests are unavailable until a booking endpoint is configured. Call (332) 266-1931 instead."
+        message: "Online service requests are unavailable until a booking endpoint is configured. Call (332) 256-1931 instead."
       };
     }
 
@@ -395,7 +395,7 @@
       console.error("Invalid booking endpoint configuration.", error);
       return {
         url: "",
-        message: "The booking endpoint is invalid. Online requests are disabled. Call (332) 266-1931 instead."
+        message: "The booking endpoint is invalid. Online requests are disabled. Call (332) 256-1931 instead."
       };
     }
   }
@@ -980,16 +980,16 @@
       }
 
       if (response.ok && confirmation && confirmation.received === true) {
-        statusMessage = "Request received by the service provider. This is not an appointment confirmation. Call (332) 266-1931 to confirm availability and timing.";
+        statusMessage = "Request received by the service provider. This is not an appointment confirmation. Call (332) 256-1931 to confirm availability and timing.";
         status.classList.remove("error");
       } else {
-        statusMessage = "The service could not confirm receipt. No appointment has been made. Please call (332) 266-1931.";
+        statusMessage = "The service could not confirm receipt. No appointment has been made. Please call (332) 256-1931.";
         status.classList.add("error");
       }
       status.textContent = localize(statusMessage);
     } catch (error) {
       console.error("Unable to send service request.", error);
-      statusMessage = "Unable to send your request right now. Please call (332) 266-1931.";
+      statusMessage = "Unable to send your request right now. Please call (332) 256-1931.";
       status.textContent = localize(statusMessage);
       status.classList.add("error");
     } finally {
@@ -1013,8 +1013,8 @@
 
     if (includePhoneLink) {
       const link = document.createElement("a");
-      link.href = "tel:+13322661931";
-      link.textContent = localize("Call (332) 266-1931");
+      link.href = "tel:+13322561931";
+      link.textContent = localize("Call (332) 256-1931");
       message.append(document.createElement("br"), link);
     }
 
@@ -1028,25 +1028,25 @@
 
     if (matches("human", "person", "mechanic", "someone", "talk to", "representative", "persona", "mecánico", "mecanico", "hablar con")) {
       return {
-        text: "I can’t receive messages for the mechanic. Call (332) 266-1931 to speak with them directly.",
+        text: "I can’t receive messages for the mechanic. Call (332) 256-1931 to speak with them directly.",
         contact: true
       };
     }
     if (matches("area", "areas", "where", "location", "dfw", "dallas", "fort worth", "service zone", "zona", "dónde", "donde", "ubicación", "ubicacion", "cobertura")) {
       return {
-        text: "Call (332) 266-1931 to confirm whether service is available for your address.",
+        text: "Call (332) 256-1931 to confirm whether service is available for your address.",
         contact: true
       };
     }
     if (matches("hour", "hours", "open", "when", "time", "schedule", "horario", "hora", "abierto", "abren")) {
       return {
-        text: "Call (332) 266-1931 to confirm current availability. No business hours are listed here.",
+        text: "Call (332) 256-1931 to confirm current availability. No business hours are listed here.",
         contact: true
       };
     }
     if (matches("price", "pricing", "cost", "how much", "fee", "precio", "precios", "costo", "cuánto", "cuanto")) {
       return {
-        text: "Call (332) 266-1931 with your vehicle and service details to discuss an estimate. Cost depends on the vehicle and work requested.",
+        text: "Call (332) 256-1931 with your vehicle and service details to discuss an estimate. Cost depends on the vehicle and work requested.",
         contact: true
       };
     }
@@ -1070,7 +1070,7 @@
     }
     if (matches("book", "booking", "appointment", "schedule", "cita", "reservar", "reservación", "reserva")) {
       return {
-        text: "Online requests are disabled until a service endpoint is configured. Call (332) 266-1931 instead.",
+        text: "Online requests are disabled until a service endpoint is configured. Call (332) 256-1931 instead.",
         contact: true
       };
     }
@@ -1082,7 +1082,7 @@
     }
 
     return {
-      text: "I only have preset answers about listed services and general information. Messages here are not sent to a person. Call (332) 266-1931 for anything that needs a direct response.",
+      text: "I only have preset answers about listed services and general information. Messages here are not sent to a person. Call (332) 256-1931 for anything that needs a direct response.",
       contact: true
     };
   }
